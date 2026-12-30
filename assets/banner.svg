@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" role="img" aria-labelledby="t">
-<title id="t">James Barrett, PhD. Machine learning engineer: explainable AI, time series, ML security.</title>
+<title id="t">James Barrett, PhD. AI consultant and machine learning engineer: explainable AI, time series, ML security.</title>
 <rect width="1280" height="300" rx="16" fill="#0b1020"/>
 <g font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
 <text x="60" y="122" font-size="64" font-weight="700" fill="#f4f6fb">James Barrett, PhD</text>
-<text x="60" y="178" font-size="36" font-weight="600" fill="#8ab8ff">Machine learning engineer</text>
+<text x="60" y="178" font-size="36" font-weight="600" fill="#8ab8ff">AI consultant and ML engineer</text>
 <text x="60" y="226" font-size="27" fill="#b4bdd3">Explainable AI · Time series · ML security</text>
 </g>
 <line x1="800" y1="230" x2="1212" y2="230" stroke="#3a4564" stroke-width="1.5"/>

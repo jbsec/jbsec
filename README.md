@@ -1,20 +1,29 @@
-<img src="assets/banner.svg" width="100%" alt="James Barrett, PhD. Machine learning engineer: explainable AI, time series, ML security.">
+<img src="assets/banner.svg" width="100%" alt="James Barrett, PhD. AI consultant and machine learning engineer: explainable AI, time series, ML security.">
 
-**I build forecasting and anomaly detection models for large-scale telecom data, and the tools that let people see why a model made its prediction.**
+**I advise on AI and build machine learning models that people can understand, question and trust.**
 
-I have a PhD in machine learning for telecom networks and more than three years of industry R&D at Ribbon Communications, where one of my methods became part of a company patent. I'm based in Bristol, UK.
+I currently advise on government policy research into emerging technologies, and I spent more than three years in industry R&D at Ribbon Communications, where one of my methods became part of a company patent. I have a PhD in machine learning for telecom networks and I'm based in Bristol, UK.
 
-**Open to machine learning engineering roles, in Bristol or remote.**
+**Open to AI consulting and machine learning engineering roles, in Bristol or remote.**
 
 [**Portfolio**](https://jbsec.github.io/portfolio-site/) · [**LinkedIn**](https://www.linkedin.com/in/jbsec) · [**Google Scholar**](https://scholar.google.co.uk/citations?hl=en&user=LFARMX8AAAAJ)
 
-## Highlights
+## Consulting and industry experience
 
-- **Industry R&D:** built explainable models for multivariate time-series forecasting on large-scale telecom datasets at Ribbon Communications (2022 to 2026), with lower RMSE than the state-of-the-art models they were compared with.
-- **Patent:** my temporal machine learning method is included in a Ribbon Communications patent.
-- **Published research:** first author on an explainable forecasting paper in the ICMLT 2024 conference proceedings.
-- **Advisory work:** consultant on government policy research into emerging technologies, through the Accelerated Capability Environment (ACE).
-- **Teaching:** Data Science Lecturer at UWE Bristol, covering data science, cybersecurity and ML vulnerabilities.
+- **Accelerated Capability Environment (ACE), consultant, 2025 to present.** I advise on government policy research into emerging technologies, and turn data science and AI security findings into guidance that public-sector stakeholders can act on.
+- **Ribbon Communications, R&D intern then R&D specialist, 2022 to 2026.** I built explainable forecasting models for large-scale telecom data, with lower RMSE than the state-of-the-art models they were compared with. I also took my PhD research towards production use in telecom infrastructure.
+- **UWE Bristol, data science lecturer and researcher, 2022 to present.** I lead applied research on explainable AI for academic and industrial partners, and teach data science, cybersecurity and ML vulnerabilities.
+
+## Experience across the AI lifecycle
+
+| Stage | What I've done |
+| --- | --- |
+| **Understand the problem** | Worked with a telecom company on fraud, anomaly detection and network maintenance, and advised public-sector stakeholders on emerging technology |
+| **Prepare the data** | Turned raw call records into time series ready for modelling, and generated synthetic call data so models can be tested without customer records |
+| **Build and evaluate** | Developed multivariate forecasting and anomaly detection models, and benchmarked them against state-of-the-art baselines |
+| **Explain the results** | Designed temporal explanation methods, and built interactive tools that let analysts explore a forecast without writing code |
+| **Move towards production** | Scaled research methods to big-data settings and integrated them with real telecom infrastructure, with a focus on product security |
+| **Manage risk and share knowledge** | Assessed interpretability, security and adversarial risk in ML systems, and trained others through lecturing and mentoring |
 
 ## Selected projects
 
@@ -49,4 +58,4 @@ I have a PhD in machine learning for telecom networks and more than three years 
 
 ## Get in touch
 
-The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/jbsec). I'm especially interested in roles working on time series, anomaly detection, explainability or ML security.
+The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/jbsec). I'm especially interested in advising on and building AI systems that have to be explained, secured or trusted, and in work on time series and anomaly detection.
