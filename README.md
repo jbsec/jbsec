@@ -1,9 +1,52 @@
-My research and development focus specalises in machine learning and explainability systems, with a focus on statistical analysis of multivariate time-series data. I work in a capacity to bridge the gap between academic research in ML and industral deployment, with my ongoing roles in consultancy for the ARN research group and former consultancy at Ribbon Communications. My system design specalism reloves around benchmarking ML systems that focus on XAI, temporal-causality (focus of PhD) and adversarial robustness. I also work to intergate language models into my system design, and incorporating latest developments in statstical/data analysis to translate these advances into industral-applications in an interdisciplinary approach. I have experience with application development and security, working with big data, object detection, and data visualisation.
+<img src="assets/banner.svg" width="100%" alt="James Barrett, PhD. Machine learning engineer: explainable AI, time series, ML security.">
 
-I currently work as a lecturer and part-time researcher in data science for UWE Bristol, also consulting for ARN, and formerly Ribbon Communications. I am currently engaged as a faculty researcher exploring XAI, and advising government policy research, whilst working to engage professionally and contribute applications through open-source repositories here on GH. I have worked on developing IP and patents at Ribbon Communications, and conducted internal and external consulting for specialst XAI/ML. My research contributions can be found on my Scholar profile here: (http://bit.ly/4xDrwaB). I currently hold a BSc in Applied Computing Technologies, my UGT thesis focused on building an IMSI-catcher (stingray) with dual purpose as a portable BTS, running on a debian-based OS through SDR hardware. I also hold an MSc in Cyber Security (MSc thesis focusing on Maratime OSINT, developing a basic framework for maratime-focused pen-tests), and a PhD in Machine Learning for Telecoms Network Systems/Predictive Analytics and Data Visualisation, you can read my thesis here (https://bit.ly/4eOgJ5Y). I'm currently also attached to an object-detection based project at UWE in early stages of development within an internal research team.
+**I build forecasting and anomaly detection models for large-scale telecom data, and the tools that let people see why a model made its prediction.**
 
-I'm interested in contributing to explainability and interpretability-based research, with a focus on SoTA-forecasting models handling multi-variate time series data. I also also interested in language model based applications as middleware to statistical analysis tools. I also am open to cyber and or general data analysis or statistical based research contributions, with a preference to regression-based methods, however I am also open to working with classification/clustering methods also. I have worked with a variety of tools and languages/platforms and systems, with my key strengths towards Python, Linux, and C#-based application development. My prefered deployment tooling is Docker, and have experience working with virtualisation technologies. I have also worked with kernel development in C, and hardware experience in PCB design, robotics, and raspberry pi/arduino based projects.
+I have a PhD in machine learning for telecom networks and more than three years of industry R&D at Ribbon Communications, where one of my methods became part of a company patent. I'm based in Bristol, UK.
 
-Please feel free to reach out, and or fork/suggest changes to any of my open-source repositories.
+**Open to machine learning engineering roles, in Bristol or remote.**
 
-- James
+[**Portfolio**](https://jbsec.github.io/portfolio-site/) · [**LinkedIn**](https://www.linkedin.com/in/jbsec) · [**Google Scholar**](https://scholar.google.co.uk/citations?hl=en&user=LFARMX8AAAAJ)
+
+## Highlights
+
+- **Industry R&D:** built explainable models for multivariate time-series forecasting on large-scale telecom datasets at Ribbon Communications (2022 to 2026), with lower RMSE than the state-of-the-art models they were compared with.
+- **Patent:** my temporal machine learning method is included in a Ribbon Communications patent.
+- **Published research:** first author on an explainable forecasting paper in the ICMLT 2024 conference proceedings.
+- **Advisory work:** consultant on government policy research into emerging technologies, through the Accelerated Capability Environment (ACE).
+- **Teaching:** Data Science Lecturer at UWE Bristol, covering data science, cybersecurity and ML vulnerabilities.
+
+## Selected projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**VISION**](https://github.com/jbsec/VISON-RollingEvals-Demo) | Interactive timeline of SHAP explanations, so an analyst can step through a forecast and see what drove each prediction. Early prototype from my PhD, using simulated call data. | Python, SHAP, scikit-learn, Plotly, Streamlit |
+| [**SimpleSpecs**](https://github.com/jbsec/SimpleSpecs) | Windows desktop app that scans a PC's hardware and rates it out of 10. Ships as a single EXE, with unit tests and automated builds. | C#, .NET 8, WPF, GitHub Actions |
+| [**Portfolio site**](https://github.com/jbsec/portfolio-site) | My portfolio, with no framework or build step. Every push is checked for valid HTML and broken links, then deployed. | HTML, CSS, JavaScript, GitHub Actions |
+
+## Skills
+
+| Area | Tools and methods |
+| --- | --- |
+| **Machine learning** | Time-series forecasting, anomaly and fraud detection, regression, classification, clustering, ensembles, PyTorch, scikit-learn |
+| **Explainable AI** | SHAP, LIME, temporal explanations, causal analysis, adversarial robustness |
+| **Engineering** | Python, SQL, R, C#, C, Bash, Linux, Docker, virtualisation, Git, Streamlit |
+| **Security** | ML security, network and cellular security, penetration testing, OSINT |
+| **Also worked with** | Language models as a layer over statistical tools, object detection, kernel development in C, PCB design, robotics, Raspberry Pi and Arduino |
+
+## Publications
+
+- **Temporal Explainability for Near Real-Time Predictions in Telecom Networks** (2026). [SSRN preprint](https://ssrn.com/abstract=7619901)
+- **Interactive Machine Learning for Identifying Threats to Security and Service in Large-Scale Mobile Networks** (2026). [PhD thesis, UWE Bristol](https://scholar.google.co.uk/citations?view_op=view_citation&hl=en&user=LFARMX8AAAAJ&citation_for_view=LFARMX8AAAAJ:IjCSPb-OGe4C)
+- **Analyst-Driven XAI for Time Series Forecasting: Analytics for Telecoms Maintenance** (2024). [ICMLT 2024](https://doi.org/10.1145/3674029.3674035)
+- **Trends and Challenges in Data Analytics and Machine Learning Using Call Detail Records in Telecom Systems** (2022). [Google Scholar](https://scholar.google.co.uk/citations?view_op=view_citation&hl=en&user=LFARMX8AAAAJ&citation_for_view=LFARMX8AAAAJ:2osOgNQ5qMEC)
+
+## Education
+
+- **PhD**, Cybersecurity, Telecommunication Analytics and Machine Learning, UWE Bristol (2026)
+- **MSc**, Cyber Forensics and Counterterrorism, University of Plymouth (Distinction). My dissertation was a penetration-testing framework for maritime networks.
+- **BSc**, Applied Computing Technologies, University of Plymouth (First Class). My dissertation was a portable cellular base station on software-defined radio, built to study weaknesses in mobile networks.
+
+## Get in touch
+
+The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/jbsec). I'm especially interested in roles working on time series, anomaly detection, explainability or ML security.
